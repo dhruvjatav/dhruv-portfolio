@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhruv Kumar Jatav – ECE Engineer, Perovskite PV R&amp;D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#061c1b;--bg2:#0b2d2a;--tx:#ecfaf6;--mu:#9bc4bb;--ac:#ffb347;--ac2:#5eead4;--ln:rgba(255,255,255,.14);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eefaf6;--bg2:#dcf1ea;--tx:#06201d;--mu:#3f6a62;--ac:#b85a00;--ac2:#00718a;--ln:rgba(13,17,40,.18);color-scheme:light}}
+:root[data-theme="light"]{--bg:#eefaf6;--bg2:#dcf1ea;--tx:#06201d;--mu:#3f6a62;--ac:#b85a00;--ac2:#00718a;--ln:rgba(13,17,40,.18);color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:Syne,"DM Sans",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1.2rem,5vw,3rem)}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + .9rem) clamp(1.2rem,5vw,3rem) .9rem;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 60%,transparent)}
+nav b{font-family:Syne,sans-serif;font-weight:800}
+nav div{display:flex;gap:1.3rem;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mu)}nav a:hover{color:var(--tx)}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center}
+.hero h1{font-size:clamp(2.8rem,8.5vw,6.2rem);font-weight:800;letter-spacing:-.03em;max-width:9ch}
+.hero p{max-width:34ch;font-size:1.2rem;color:var(--mu);margin:1.4rem 0 2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--ln)}
+.btn.p{background:var(--ac);color:#0d1128;border-color:var(--ac)}
+.btn:hover{transform:translateY(-2px)}
+.stack{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem;font-size:.85rem;color:var(--mu)}
+.stack span{display:flex;align-items:center;gap:.45rem;padding:.3rem .7rem;border:1px solid var(--ln);border-radius:999px;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.stack i{width:.7rem;height:.7rem;border-radius:50%}
+section{padding:clamp(4rem,10vw,7rem) 0}
+section.alt{background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(8px)}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:1.6rem;font-weight:800;letter-spacing:-.02em}
+.lead{max-width:60ch;font-size:1.2rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);margin-top:2.5rem;border-radius:14px;overflow:hidden}
+.facts div{background:var(--bg);padding:1.3rem}
+.facts b{display:block;font:800 1.5rem Syne,sans-serif;color:var(--ac)}
+.facts span{color:var(--mu);font-size:.95rem}
+.role{display:grid;grid-template-columns:200px 1fr;gap:1rem 2.5rem;padding:2rem 0;border-top:1px solid var(--ln)}
+.role time{color:var(--ac);font-weight:700}
+.role h3{font-size:1.5rem;margin-bottom:.2rem}
+.role .co{color:var(--mu);margin-bottom:.8rem}
+ul{margin:0;padding-left:1.1rem}li{margin:.4rem 0;max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.card{padding:1.6rem;border:1px solid var(--ln);border-radius:18px;background:color-mix(in srgb,var(--bg) 82%,transparent);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.card h3{font-size:1.25rem;margin-bottom:.8rem}
+.card li{font-size:.96rem;color:var(--mu)}
+.tag{display:inline-block;margin-bottom:1rem;font-size:.8rem;font-weight:700;color:var(--ac2)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.edu div{border-left:3px solid var(--ac);padding-left:1rem}
+.edu b{display:block}.edu span{color:var(--mu);font-size:.95rem}
+.contact{text-align:center}
+.contact h2{margin-inline:auto;max-width:14ch}
+.contact p{color:var(--mu);margin:0 auto 2rem;max-width:44ch}
+.contact .btns{justify-content:center}
+footer{padding:2rem 0;text-align:center;color:var(--mu);font-size:.9rem}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (max-width:720px){nav div a:nth-child(n+4){display:none}.role{grid-template-columns:1fr}#gl{opacity:.55}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vmax 45vmax at 88% 8%,color-mix(in srgb,var(--ac) 24%,transparent),transparent 60%),radial-gradient(55vmax 45vmax at 2% 92%,color-mix(in srgb,var(--ac2) 22%,transparent),transparent 60%)}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:6;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.hero h1{background:linear-gradient(100deg,var(--tx) 35%,var(--ac) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+.pill{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:1.6rem;padding:.45rem 1rem;border:1px solid var(--ln);border-radius:999px;font-size:.9rem;color:var(--mu);background:color-mix(in srgb,var(--bg) 60%,transparent);backdrop-filter:blur(8px)}
+.pill i{width:.55rem;height:.55rem;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 .6rem rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.btn.p{background:linear-gradient(100deg,var(--ac),#ffd27a);box-shadow:0 8px 30px color-mix(in srgb,var(--ac) 40%,transparent)}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.9rem;background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.contact h2::after{margin-inline:auto}
+.card{backdrop-filter:blur(12px);background:linear-gradient(160deg,color-mix(in srgb,var(--tx) 8%,transparent),color-mix(in srgb,var(--tx) 2%,transparent))}
+.card:hover{box-shadow:0 14px 40px color-mix(in srgb,var(--ac) 22%,transparent)}
+.facts b{font-size:1.7rem}
+.role{position:relative}.role::before{content:"";position:absolute;left:-1.1rem;top:2.5rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--ac);box-shadow:0 0 14px var(--ac)}
+.pic{display:block;width:100%;height:200px;border-radius:18px;border:1px solid var(--ln);margin-bottom:2.4rem;fill:none;stroke:var(--ac2);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;background:linear-gradient(135deg,color-mix(in srgb,var(--ac2) 18%,transparent),color-mix(in srgb,var(--ac) 14%,transparent))}
+.pic .a{stroke:var(--ac)}.pic .f{fill:var(--ac);stroke:none}.pic .d{opacity:.3}
+@media (max-width:720px){.role::before{display:none}}
+@media (prefers-reduced-motion:reduce){.pill i{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="bar"></div>
+<nav><b>DKJ</b><div><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main>
+<header class="hero"><div class="wrap">
+<div class="pill"><i></i>Open to PV R&amp;D and thin-film roles</div>
+<h1>Dhruv Kumar Jatav</h1>
+<p>Electronics and communication engineer building perovskite solar cells, one thin film at a time.</p>
+<div class="btns"><a class="btn p" href="#experience">See my research work</a><a class="btn" href="#contact">Get in touch</a></div>
+</div></header>
+
+<section id="about" class="alt"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Microchip illustration"><rect x="320" y="60" width="160" height="100" rx="10"/><rect class="a" x="350" y="85" width="100" height="50" rx="4"/><path d="M340 60V30M370 60V30M400 60V30M430 60V30M460 60V30M340 160v30M370 160v30M400 160v30M430 160v30M460 160v30"/><path class="a" d="M320 85h-50l-30 25h-80M320 135h-50l-30-25M480 85h50l30 25h80M480 135h50l30-25"/><circle class="f" cx="160" cy="110" r="6"/><circle class="f" cx="640" cy="110" r="6"/></svg>
+<h2>From circuits to solar films</h2>
+<p class="lead">I’m an Electronics and Communication Engineering graduate with a VLSI specialization. In my R&amp;D internship I work hands-on with perovskite photovoltaics: preparing chemicals, coating substrates, encapsulating devices and testing how well they convert light into power. I’m looking for roles in PV R&amp;D, thin-film technology and process development.</p>
+<div class="facts">
+<div><b>Perovskite PV</b><span>Current R&amp;D focus</span></div>
+<div><b>2 internships</b><span>Research lab and industrial plant</span></div>
+<div><b>3 projects</b><span>Embedded systems and 5G</span></div>
+<div><b>B.Tech ECE</b><span>VLSI specialization, 2022–2026</span></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Lab flask and pressure gauge illustration"><path d="M250 30h50M262 30v60l-45 80a14 14 0 0 0 12 20h112a14 14 0 0 0 12-20l-45-80V30"/><path class="a" d="M232 150q30-14 60 0t60 0"/><circle class="f" cx="290" cy="170" r="5"/><circle cx="520" cy="110" r="72"/><path class="d" d="M520 52v12M464 110h12M564 110h12M520 156v12"/><path class="a" d="M520 110l36-36"/><circle class="f" cx="520" cy="110" r="6"/><path d="M610 70h90M610 110h90M610 150h90" class="d"/></svg>
+<h2>Experience</h2>
+<article class="role"><time>June 2026 – Nov 2026</time><div>
+<h3>Research Intern, R&amp;D</h3><div class="co">P3C Technology and Solutions Pvt. Ltd.</div>
+<ul><li>Prepared chemicals and solutions for PS-LE and perovskite layers.</li><li>Prepared substrates and ran spin-coating for perovskite photovoltaic devices.</li><li>Learned the complete encapsulation process used to improve device stability.</li><li>Tested devices and analysed performance with Voc, Jsc/Isc, FF and PCE.</li><li>Now studying PIN perovskite cell architecture, sputtering and NiOₓ thin-film processing.</li></ul></div></article>
+<article class="role"><time>Jun – Jul 2025</time><div>
+<h3>Instrumentation Intern</h3><div class="co">National Fertilizers Limited (NFL), Guna</div>
+<ul><li>Trained in field instrumentation and control systems in the Urea-1 plant.</li><li>Assisted with calibration and maintenance of pressure, flow and temperature sensors.</li><li>Gained exposure to DCS/PLC operations and industrial safety standards.</li></ul></div></article>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Circuit board with wireless signal illustration"><rect x="200" y="45" width="300" height="130" rx="14"/><rect class="a" x="330" y="80" width="70" height="60" rx="5"/><circle class="f" cx="240" cy="80" r="7"/><circle class="f" cx="240" cy="110" r="7"/><circle class="f" cx="240" cy="140" r="7"/><path class="d" d="M255 80h60M255 110h60M255 140h60M400 100h70M400 125h70"/><path class="a" d="M540 80a45 45 0 0 1 0 60M570 62a70 70 0 0 1 0 96M600 44a95 95 0 0 1 0 132"/></svg>
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><span class="tag">Embedded systems</span><h3>Arduino street light with auto intensity control</h3><ul><li>Built and programmed an Arduino Uno system that adjusts LED intensity automatically.</li><li>Handled LED circuits, hardware connections and circuit integration.</li><li>Explored energy-efficient lighting control.</li></ul></div>
+<div class="card"><span class="tag">Sensors</span><h3>Object detection using an ultrasonic sensor</h3><ul><li>Built a system that measures distance and detects nearby objects.</li><li>Worked on sensor interfacing, distance measurement and hardware testing.</li></ul></div>
+<div class="card"><span class="tag">Wireless and machine learning</span><h3>Channel estimation in 5G using a neural network</h3><ul><li>Studied channel estimation techniques used in 5G communication.</li><li>Explored how neural networks can improve estimation accuracy.</li><li>Built understanding of 5G principles and wireless channel behaviour.</li></ul></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Oscilloscope waveform illustration"><path class="d" d="M40 40h720M40 110h720M40 180h720M160 20v180M280 20v180M400 20v180M520 20v180M640 20v180"/><path d="M40 110c40-90 80-90 120 0s80 90 120 0 80-90 120 0 80 90 120 0 80-90 120 0"/><path class="a" d="M40 110h80l20-50 30 100 30-100 30 100 30-50h540" style="opacity:.7"/></svg>
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Photovoltaic R&amp;D</h3><ul><li>Chemical preparation and solution processing</li><li>Substrate preparation and spin-coating</li><li>Device encapsulation</li><li>PV testing: Voc, Jsc/Isc, FF, PCE</li></ul></div>
+<div class="card"><h3>Electronics</h3><ul><li>Arduino programming</li><li>Sensor interfacing and circuit integration</li><li>VLSI coursework</li></ul></div>
+<div class="card"><h3>Industrial and instrumentation</h3><ul><li>Sensor calibration and maintenance</li><li>DCS/PLC exposure</li><li>Industrial safety standards</li></ul></div>
+<div class="card"><h3>Working style</h3><ul><li>Teamwork and time management</li><li>Works well under pressure</li><li>Adaptable; MS Excel, MS Word, data management</li></ul></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Graduation cap illustration"><path d="M400 45L580 100 400 155 220 100z"/><path d="M310 128v38c0 22 180 22 180 0v-38"/><path class="a" d="M580 100v60"/><circle class="f" cx="580" cy="168" r="7"/></svg>
+<h2>Education</h2>
+<div class="edu">
+<div><b>B.Tech, Electronics and Communication (VLSI)</b><span>Jaypee University of Engineering and Technology, Guna, 2022–2026</span></div>
+<div><b>Senior Secondary (12th), MP Board</b><span>R.N. Convent High Secondary School, Guna, 2021, 63%</span></div>
+<div><b>Secondary (10th), MP Board</b><span>R.N. Convent High Secondary School, Guna, 2019, 85%</span></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap rv">
+<svg class="pic" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Envelope illustration"><rect x="300" y="55" width="200" height="120" rx="12"/><path class="a" d="M300 70l100 70 100-70"/><path class="d" d="M200 110h70M530 110h70M220 140h50M530 140h50"/><circle class="f" cx="190" cy="110" r="6"/><circle class="f" cx="610" cy="110" r="6"/></svg>
+<h2>Let’s work on something bright</h2>
+<p>Open to PV R&amp;D, thin-film and process development roles. The fastest way to reach me is email or LinkedIn.</p>
+<div class="btns"><a class="btn p" href="mailto:jatavdhruv89@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/Dhruv-kumar-jatav" target="_blank" rel="noopener">Open LinkedIn</a></div>
+</div></section>
+</main>
+<footer>© 2026 Dhruv Kumar Jatav. Guna, Madhya Pradesh.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var cv=document.getElementById('gl'),R;
+try{R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){return}
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(40,1,.1,100);C.position.set(0,2.6,9);C.lookAt(0,0,0);
+S.add(new THREE.AmbientLight(0xffffff,.8));
+var d=new THREE.DirectionalLight(0xffd9a0,1.1);d.position.set(3,8,4);S.add(d);
+var cols=[0x7fd8e6,0x8f7bff,0x2a1a14,0x58d68d,0xf4d03f,0xcfd6e4],th=[.22,.1,.3,.1,.07,.1],op=[.35,.8,1,.8,.85,.95];
+var G=new THREE.Group(),L=[];
+cols.forEach(function(c,i){
+var m=new THREE.Mesh(new THREE.BoxGeometry(3.4,th[i],3.4),new THREE.MeshStandardMaterial({color:c,transparent:true,opacity:op[i],roughness:.35,metalness:i==5?.8:.1,emissive:i==2?0x3a2008:0x000000}));
+var e=new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),new THREE.LineBasicMaterial({color:0xffb347,transparent:true,opacity:i==2?.9:.25}));
+m.add(e);G.add(m);L.push(m)});
+var N=140,pg=new THREE.BufferGeometry(),pp=new Float32Array(N*3);
+for(var i=0;i<N;i++){pp[i*3]=(Math.random()-.5)*7;pp[i*3+1]=Math.random()*8-4;pp[i*3+2]=(Math.random()-.5)*7}
+pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
+var P=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffc66b,size:.07,transparent:true,opacity:.8}));S.add(P);
+var H=new THREE.Group(),bar=document.getElementById('bar');
+var ico=new THREE.Mesh(new THREE.IcosahedronGeometry(2,1),new THREE.MeshBasicMaterial({color:0x7fd8e6,wireframe:true,transparent:true,opacity:.4}));
+var core=new THREE.Mesh(new THREE.IcosahedronGeometry(1,0),new THREE.MeshStandardMaterial({color:0xffb347,emissive:0xff8a00,emissiveIntensity:.7,flatShading:true}));
+var ring=new THREE.Mesh(new THREE.TorusGeometry(2.9,.012,8,160),new THREE.MeshBasicMaterial({color:0xffb347,transparent:true,opacity:.6}));ring.rotation.x=1.2;
+H.add(ico,core,ring);S.add(H);
+var mx=0,my=0;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function size(){var w=innerWidth,h=innerHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();H.position.x=w>800?2.6:0;H.scale.setScalar(w>800?1:.7)}
+size();addEventListener('resize',size);
+var t=0,ex=0;
+function tick(){
+var sy=scrollY,target=Math.min(1,sy/(innerHeight*.9));ex+=(target-ex)*.08;
+var base=[2.8,1.9,1.1,.3,-.3,-.9];
+L.forEach(function(m,i){m.position.y=(base[i]-1.4)*(.45+ex*.85)});
+t+=reduce?0:.004;
+G.rotation.y=t+sy*.0016+mx*.6;G.rotation.x=my*.25+ex*.2;P.rotation.y=t*.6+sy*.0004+mx*.3;H.rotation.y=t*1.6+sy*.002+mx*.6;H.rotation.x=t*.8+my*.4;ring.rotation.z=t*2;core.rotation.y=-t*3;bar.style.transform='scaleX('+Math.min(1,sy/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')';
+var a=P.geometry.attributes.position;
+if(!reduce){for(var i=0;i<N;i++){var y=a.array[i*3+1]-.012;a.array[i*3+1]=y<-4?4:y}a.needsUpdate=true}
+R.render(S,C);requestAnimationFrame(tick)}
+tick();
+})();
+</script>
+</body>
+</html>
