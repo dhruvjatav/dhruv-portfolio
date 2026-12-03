@@ -1,49 +1,92 @@
-# Dhruv Kumar Jatav | Electronics & Communication Engineer
+# Dhruv Kumar Jatav
 
-**ECE Graduate | Perovskite Solar Cell R&D | Electronics & Hardware Engineering**
+### Electronics & Communication Engineer | Hardware Engineering | Perovskite Solar Cell R&D
 
-Welcome to my GitHub repository! I am an Electronics and Communication Engineering graduate with practical exposure to research and development, perovskite solar-cell fabrication and testing, and field measurement and instrumentation.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/ECE_Graduate-2026-1565C0?style=for-the-badge](https://img.shields.io/badge/ECE_Graduate-2026-1565C0?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Hardware_Engineering-0D47A1?style=for-the-badge](https://img.shields.io/badge/Hardware_Engineering-0D47A1?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/R%26D-Perovskite_Solar-1976D2?style=for-the-badge](https://img.shields.io/badge/R%26D-Perovskite_Solar-1976D2?style=for-the-badge)" />
+\</p>
 
-I am interested in building my career in Core Electronics, Hardware Engineering, Electronics Testing, Production and Renewable Energy Technologies.
+\<p align="center">
+&#x20; \<a href="[https://dhruvjatav.github.io/dhruv-portfolio/](https://dhruvjatav.github.io/dhruv-portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-1565C0?style=for-the-badge](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-1565C0?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/dhruvjatav](https://github.com/dhruvjatav)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-## 🌐 Portfolio Website
-
-**Explore my professional portfolio:**
-
-[Visit My ECE Portfolio](https://dhruvjatav.github.io/dhruv-portfolio/)
+---
 
 ## 👨‍💻 About Me
 
-- **Education:** B.Tech in Electronics & Communication Engineering
-- **University:** Jaypee University of Engineering & Technology, Guna
-- **Graduation Year:** 2026
-- **Primary Interest:** Core Electronics and Hardware Engineering
-- **Research Interest:** Perovskite Solar Cell Technology
+I am an Electronics and Communication Engineering graduate from **Jaypee University of Engineering & Technology, Guna (2026)**, with practical exposure to research and development, perovskite solar-cell fabrication and testing, and field measurement and instrumentation.
+
+I am interested in developing my career in Core Electronics, Hardware Engineering, Electronics Testing, Production and Renewable Energy Technologies.
+
+- 🎓 B.Tech – Electronics & Communication Engineering
+- 🔬 6 months of R&D internship experience
+- ☀️ Exposure to perovskite solar-cell fabrication and testing
+- ⚙️ Experience in field measurement and instrumentation
+- 🎯 Interested in Core ECE and Hardware Engineering opportunities
 
 ## 💼 Internship Experience
 
-### Research and Development Intern
-**P3C Technology and Solutions Pvt. Ltd. | June 2026 – November 2026**
+### 1. Research and Development Intern
 
-- Worked on perovskite solar-cell fabrication and testing workflows.
-- Gained practical exposure to research and development activities.
-- Developed an understanding of photovoltaic device fabrication and testing.
+**P3C Technology and Solutions Pvt. Ltd.**
 
-### Instrumentation Intern
-**National Fertilizers Limited (NFL) | June 2025 – July 2025**
+*June 2026 – November 2026*
 
-- Completed a six-week internship in Field Measurement and Instrumentation.
-- Gained exposure to instrumentation and measurement practices.
+- Worked on perovskite solar-cell fabrication workflows.
+- Gained practical exposure to solar-cell testing.
+- Developed an understanding of photovoltaic device research and development.
+
+### 2. Instrumentation Intern
+
+**National Fertilizers Limited (NFL)**
+
+*June 2025 – July 2025 | 6 Weeks*
+
+- Completed an internship in Field Measurement and Instrumentation.
+- Gained exposure to measurement and instrumentation practices.
 
 ## 🛠️ Technical Skills
 
-- Electronics Fundamentals
-- Microcontroller Fundamentals
-- Digital Multimeter
-- Soldering
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Electronics-Fundamentals-1565C0?style=flat-square](https://img.shields.io/badge/Electronics-Fundamentals-1565C0?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Microcontrollers-Basics-1976D2?style=flat-square](https://img.shields.io/badge/Microcontrollers-Basics-1976D2?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Multimeter-Testing-0D47A1?style=flat-square](https://img.shields.io/badge/Multimeter-Testing-0D47A1?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Soldering-Hardware-1565C0?style=flat-square](https://img.shields.io/badge/Soldering-Hardware-1565C0?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Instrumentation-Measurement-1976D2?style=flat-square](https://img.shields.io/badge/Instrumentation-Measurement-1976D2?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Perovskite-Solar_R%26D-0D47A1?style=flat-square](https://img.shields.io/badge/Perovskite-Solar_R%26D-0D47A1?style=flat-square)" />
+\</p>
+
+**Areas of Interest**
+
 - Electronics Testing and Troubleshooting
-- Perovskite Solar-Cell Fabrication and Testing
-- Field Measurement and Instrumentation
+- Hardware Development
+- PCB Design and Electronics
+- Renewable Energy Technologies
+- RF Electronics
+- Production and Quality
+
+## 🔬 Research & Technical Interests
+
+**Perovskite Solar Cell Technology**
+
+My R&D internship introduced me to perovskite solar-cell fabrication and testing workflows. I am interested in exploring photovoltaic technologies, device performance and renewable energy applications.
+
+## 🌐 Explore My Portfolio
+
+\<p align="center">
+&#x20; \<a href="[https://dhruvjatav.github.io/dhruv-portfolio/](https://dhruvjatav.github.io/dhruv-portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_MY_ECE_PORTFOLIO-Visit_Website-1565C0?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_ECE_PORTFOLIO-Visit_Website-1565C0?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+Visit my portfolio to explore my professional profile, technical experience and projects.
 
 ## 🎯 Career Interests
 
@@ -52,20 +95,16 @@ I am interested in building my career in Core Electronics, Hardware Engineering,
 - Electronics Testing Engineer
 - Production Engineer
 - RF Electronics Trainee
-- Solar Cell Research and Development
+- Solar Cell Research & Development
 
-## 📂 Projects
+## 📊 GitHub Profile
 
-Explore my portfolio website for my technical projects, research experience, and electronics-related work.
-
-[View Projects and Technical Portfolio](https://dhruvjatav.github.io/dhruv-portfolio/)
-
-## 📫 Connect With Me
-
-- **Portfolio:** https://dhruvjatav.github.io/dhruv-portfolio/
-- **LinkedIn:** Add your LinkedIn profile URL here.
-- **Email:** Add your professional email address here.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=dhruvjatav&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=dhruvjatav\&show_icons=true\&theme=default\&hide_border=true)" alt="GitHub statistics" /> \</p>
 
 ---
 
-*Thank you for visiting my GitHub profile! I am continuously learning, developing my technical skills, and exploring opportunities in Electronics and Communication Engineering.*
+\<p align="center">
+&#x20; \<b>Learning | Building | Exploring Electronics\</b>
+&#x20; \<br/>
+&#x20; Thank you for visiting my GitHub repository!
+\</p>
