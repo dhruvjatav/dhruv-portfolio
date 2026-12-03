@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhruv Kumar Jatav | Electronics &amp; Communication Engineer</title>
+<meta name="description" content="Portfolio of Dhruv Kumar Jatav, B.Tech ECE (VLSI) graduate with experience in photovoltaic R&amp;D, embedded projects and industrial instrumentation.">
+<meta name="theme-color" content="#F8FAFC">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens ===== */
+:root{--bg:#F8FAFC;--bg2:#EFF6FF;--card:#FFFFFF;--tx:#0F172A;--mu:#475569;--rb:#2563EB;--eb:#3B82F6;--cy:#06B6D4;--ln:#DBEAFE;--sh:0 10px 30px rgba(37,99,235,.08);--r:18px;
+--fh:"Plus Jakarta Sans",Inter,system-ui,sans-serif;--fb:Inter,system-ui,sans-serif}
+/* ===== Base ===== */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 clamp(1.0625rem,1.05vw + .6rem,1.15rem)/1.7 var(--fb);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--fh);margin:0;line-height:1.12;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--eb);outline-offset:3px}
+p{margin:0}.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(1.2rem,5vw,3rem)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.6}
+main,footer{position:relative;z-index:1}
+#prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:20;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--rb),var(--cy))}
+/* ===== Navigation ===== */
+.nav{position:fixed;inset:0 0 auto;z-index:15;background:rgba(248,250,252,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font:800 1.2rem var(--fh);text-decoration:none;letter-spacing:.02em}.logo span{color:var(--rb)}
+.menu{display:flex;gap:1.7rem}.menu a{text-decoration:none;color:var(--mu);font-size:.97rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.menu a:hover{color:var(--tx)}.menu a.on{color:var(--rb);border-color:var(--rb)}
+.burger{display:none;background:var(--card);border:1px solid var(--ln);border-radius:10px;width:44px;height:44px;font-size:1.2rem;cursor:pointer;color:var(--tx)}
+/* ===== Hero ===== */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:100px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.5rem);font-weight:800;letter-spacing:-.035em;color:var(--tx)}
+.title{margin:1rem 0 .8rem;font:700 clamp(1.3rem,2.3vw,1.8rem)/1.3 var(--fh);color:var(--rb)}
+.subt{font-size:clamp(1.05rem,1.3vw,1.2rem);font-weight:500;max-width:48ch;margin-bottom:1rem}
+.intro{color:var(--mu);max-width:58ch;margin-bottom:2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:12px;font:600 .98rem var(--fb);text-decoration:none;border:1px solid var(--ln);background:var(--card);color:var(--tx);cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--eb);box-shadow:var(--sh)}
+.btn.p{background:linear-gradient(100deg,var(--rb),var(--eb));color:#fff;border-color:transparent;box-shadow:0 8px 24px rgba(37,99,235,.3)}
+.hero canvas{width:100%;height:min(58vh,470px);touch-action:pan-y}
+.wave{height:56px;overflow:hidden;opacity:.9}.wave svg{display:block;width:200%;height:100%;fill:none;stroke-width:2.2;animation:wv 16s linear infinite}.wave path{vector-effect:non-scaling-stroke}
+@keyframes wv{to{transform:translateX(-50%)}}
+/* ===== Sections ===== */
+section.sec{padding:clamp(4rem,9vw,6.5rem) 0}
+section.alt{background:rgba(239,246,255,.88);border-block:1px solid var(--ln)}
+h2{font-size:clamp(2.1rem,3.4vw,2.75rem);font-weight:800;margin-bottom:2rem}
+h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:.9rem;background:linear-gradient(90deg,var(--rb),var(--cy));transform-origin:left;transform:scaleX(0);transition:transform .8s .2s}
+.in h2::after{transform:none}
+.lead{max-width:66ch;color:var(--mu)}.sub{font-size:clamp(1.3rem,1.8vw,1.5rem);margin:3.2rem 0 .5rem}.mu{color:var(--mu)}
+.card,.facts>div{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:1.6rem;box-shadow:var(--sh);transition:box-shadow .3s,border-color .3s,transform .15s ease-out}
+.card:hover{border-color:var(--eb);box-shadow:0 16px 40px rgba(37,99,235,.15)}
+.tilt{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.4rem}
+.card h3{font-size:clamp(1.3rem,1.8vw,1.5rem);margin-bottom:.8rem}
+ul{margin:0;padding-left:1.1rem}li{margin:.4rem 0;color:var(--mu);font-size:.97rem;line-height:1.6}li::marker{color:var(--cy)}
+.lbl{display:block;font-size:.85rem;font-weight:600;color:var(--rb);margin:1rem 0 .2rem}.tag{font-size:.85rem;font-weight:600;color:var(--cy)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin:2.2rem 0 1.6rem}
+.facts b{display:block;font:800 2.2rem var(--fh);color:var(--rb);line-height:1.1}.facts span.l{font-size:.93rem;color:var(--mu)}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap}.chips span{padding:.4rem 1rem;border-radius:999px;border:1px solid var(--ln);background:var(--card);font-size:.9rem;font-weight:600;color:var(--rb)}
+.role{border-left:4px solid var(--rb);margin-bottom:1.4rem}.role time{font-size:.9rem;font-weight:600;color:var(--cy)}.role h3{margin:.3rem 0 .1rem}.co{font-weight:600;margin-bottom:.8rem}
+.proj canvas{display:block;width:100%;height:190px;border-radius:12px;margin-bottom:1rem;background:radial-gradient(circle,rgba(59,130,246,.12),transparent 70%)}
+.style-line{margin-top:1.6rem;color:var(--mu)}.style-line b{color:var(--tx)}
+.contact{text-align:center}.contact h2::after{margin-inline:auto;transform-origin:center}.contact .lead{margin:0 auto 2rem}.contact .btns{justify-content:center}
+footer{padding:1.6rem 0;text-align:center;color:var(--mu);font-size:.9rem;border-top:1px solid var(--ln);background:var(--bg)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;pointer-events:none;background:var(--tx);color:#fff;padding:.8rem 1.2rem;border-radius:12px;font-size:.95rem;z-index:30;transition:.3s;max-width:90vw}#toast.on{opacity:1;transform:translate(-50%,0)}
+.social{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}.social a{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;text-decoration:none;color:var(--mu);padding:.45rem .9rem;border:1px solid var(--ln);border-radius:999px;background:var(--card);transition:color .2s,border-color .2s}.social a:hover{color:var(--rb);border-color:var(--eb)}.social svg{width:18px;height:18px;fill:currentColor}.social i{font:800 .8rem var(--fh);font-style:normal;background:var(--rb);color:#fff;border-radius:4px;padding:0 .3rem;line-height:1.5}
+footer a{color:var(--rb);text-decoration:none;margin:0 .6rem;font-weight:500}footer a:hover{text-decoration:underline}
+/* ===== Solar-cell demo ===== */
+.sim{display:grid;grid-template-columns:1.35fr 1fr;gap:1.5rem;margin-top:1.6rem}
+.sim svg{width:100%;height:auto;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);box-shadow:var(--sh)}
+.sim text{fill:var(--mu);font:12px var(--fb)}.sim .ax{stroke:var(--mu);stroke-width:1.5;fill:none}
+.sim .cv{fill:none;stroke:var(--rb);stroke-width:3.5;stroke-linecap:round}.sim .ar{fill:rgba(59,130,246,.15)}
+.sim .mb{fill:rgba(6,182,212,.16);stroke:var(--cy);stroke-dasharray:4 3}.sim .mp{fill:var(--cy);stroke:#fff;stroke-width:2}
+.sim label{display:flex;justify-content:space-between;font-weight:600}.sim input{width:100%;accent-color:var(--rb);margin:.3rem 0 1.1rem}
+.ro{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.ro div{padding:.9rem 1rem;border-radius:14px;border:1px solid var(--ln);background:var(--card)}
+.ro b{display:block;font:800 1.5rem var(--fh);color:var(--rb)}.ro span{font-size:.85rem;color:var(--mu)}.note{font-size:.88rem;color:var(--mu);margin-top:1rem}
+/* ===== Motion ===== */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+.js .stag>*{opacity:0}.js .in .stag>*{opacity:1;animation:up .65s both;animation-delay:calc(var(--i,0)*90ms)}@keyframes up{from{opacity:0;translate:0 22px}}
+@media (max-width:860px){.burger{display:block}.menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--ln);padding:.6rem clamp(1.2rem,5vw,3rem)}
+.nav.open .menu{display:flex}.menu a{padding:.8rem 0}.hero-grid{grid-template-columns:1fr}.hero canvas{height:300px;order:-1}.hero{padding-top:88px}.sim{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.js .stag>*{opacity:1}.js .in .stag>*{animation:none}.wave svg{animation:none}h2::after{transform:none;transition:none}.btn,.card{transition:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div><canvas id="bg" aria-hidden="true"></canvas><div id="toast" role="status"></div>
+<nav class="nav" id="nav"><div class="wrap"><a class="logo" href="#home">DK<span>J</span></a>
+<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+<div class="menu" id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<header id="home" class="hero"><div class="wrap hero-grid">
+<div><h1>Dhruv Kumar Jatav</h1>
+<p class="title">Electronics &amp; Communication Engineer</p>
+<p class="subt">Building practical electronics solutions through hardware, embedded systems, testing and engineering research.</p>
+<p class="intro">I am an Electronics and Communication Engineering graduate with a VLSI specialization and practical exposure to photovoltaic research, device fabrication, testing and industrial instrumentation. I am interested in electronics engineering, hardware development, testing and production.</p>
+<div class="btns"><a class="btn p" href="#experience">Explore My Work</a><a class="btn" data-resume href="resume.pdf" download="Dhruv_Kumar_Jatav_Resume.pdf">Download Resume</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="social"><a href="https://www.linkedin.com/in/Dhruv-kumar-jatav" target="_blank" rel="noopener"><i>in</i>LinkedIn</a><a data-gh href="https://github.com/dhruvjatav" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div></div>
+<canvas id="heroc" class="s3d" data-s="hero" role="img" aria-label="Animated 3D microchip on a circuit board"></canvas>
+</div></header>
+<div class="wave" aria-hidden="true"></div>
+
+<section id="about" class="sec"><div class="wrap rv">
+<h2>About</h2>
+<p class="lead">I am an Electronics and Communication Engineer with a VLSI specialization from Jaypee University of Engineering and Technology, Guna. Alongside my coursework I built embedded and sensor-based projects and trained in industrial instrumentation at NFL. In my R&amp;D internship I worked hands-on with perovskite photovoltaic devices, from solution preparation and spin-coating to encapsulation and performance testing. I enjoy practical hardware work and I am keen to keep learning.</p>
+<div class="facts stag"><div><b><span data-count="2">2</span></b><span class="l">Internships: research lab and industrial plant</span></div><div><b><span data-count="3">3</span></b><span class="l">Academic projects</span></div><div><b><span data-count="4">4</span></b><span class="l">PV parameters tested: Voc, Jsc/Isc, FF, PCE</span></div><div><b><span data-count="4">4</span></b><span class="l">Years of B.Tech ECE (VLSI), 2022–2026</span></div></div>
+<div class="chips"><span>Core ECE</span><span>Hardware engineering</span><span>Electronics testing and production</span></div>
+</div></section>
+
+<section id="experience" class="sec alt"><div class="wrap rv">
+<h2>Professional Experience</h2>
+<div class="stag">
+<article class="card role"><time>June 2026 – November 2026</time><h3>Research and Development Intern</h3><div class="co">P3C Technology and Solutions Pvt. Ltd.</div>
+<ul><li>Prepared chemicals and solutions for PS-LE and perovskite layers.</li><li>Prepared substrates and ran spin-coating for perovskite photovoltaic devices.</li><li>Learned the complete encapsulation process used to improve device stability.</li><li>Tested devices and analysed performance with Voc, Jsc/Isc, FF and PCE.</li><li>Now studying PIN perovskite cell architecture, sputtering and NiOₓ thin-film processing.</li></ul></article>
+<article class="card role"><time>June 2025 – July 2025</time><h3>Instrumentation Intern</h3><div class="co">National Fertilizers Limited (NFL), Guna</div>
+<ul><li>Trained in field instrumentation and control systems in the Urea-1 plant.</li><li>Assisted with calibration and maintenance of pressure, flow and temperature sensors.</li><li>Gained exposure to DCS/PLC operations and industrial safety standards.</li></ul></article></div>
+<h3 class="sub">Interactive demo: how a solar cell responds</h3>
+<p class="mu">Drag the sliders to change the J–V curve. This is an illustrative model, not actual laboratory data.</p>
+<div class="sim"><svg viewBox="0 0 400 270" role="img" aria-label="Interactive J-V curve"><path class="ar" id="ar"/><rect class="mb" id="mb"/><path class="ax" d="M44 14V232H388"/><path class="cv" id="cv"/><circle class="mp" id="mp" r="6"/><text x="388" y="254" text-anchor="end">Voltage (V)</text><text x="52" y="22">Current density (mA/cm²)</text></svg>
+<div><label for="li">Light intensity <span id="lv"></span></label><input id="li" type="range" min="10" max="120" value="100">
+<label for="df">Trap defects <span id="dv"></span></label><input id="df" type="range" min="0" max="3" step=".05" value=".5">
+<div class="ro"><div><b id="oV"></b><span>Voc</span></div><div><b id="oJ"></b><span>Jsc (mA/cm²)</span></div><div><b id="oF"></b><span>Fill factor</span></div><div><b id="oP"></b><span>Efficiency (PCE)</span></div></div>
+<p class="note">More defects mean faster recombination, so Voc, FF and PCE fall.</p></div></div>
+
+</div></section>
+
+<section id="projects" class="sec"><div class="wrap rv">
+<h2>Academic Projects</h2>
+<div class="grid stag">
+<div class="card proj tilt"><canvas class="s3d" data-s="street" role="img" aria-label="3D street light with Arduino board"></canvas><span class="tag">Embedded systems</span><h3>Arduino-Based Street Light System with Automatic Intensity Control</h3>
+<span class="lbl">Objective</span><p class="mu">Adjust LED intensity automatically and explore energy-efficient lighting control.</p>
+<span class="lbl">Technologies and concepts</span><p class="mu">Arduino Uno, LED circuits, circuit integration.</p>
+<span class="lbl">My contribution</span><p class="mu">Built and programmed the system and handled the LED circuits, hardware connections and circuit integration.</p></div>
+<div class="card proj tilt"><canvas class="s3d" data-s="ultra" role="img" aria-label="3D ultrasonic sensor emitting waves"></canvas><span class="tag">Sensors</span><h3>Object Detection Using Ultrasonic Sensor</h3>
+<span class="lbl">Objective</span><p class="mu">Measure distance and detect nearby objects.</p>
+<span class="lbl">Technologies and concepts</span><p class="mu">Ultrasonic sensing, sensor interfacing, distance measurement.</p>
+<span class="lbl">My contribution</span><p class="mu">Built the system and worked on sensor interfacing, distance measurement and hardware testing.</p></div>
+<div class="card proj tilt"><canvas class="s3d" data-s="nn" role="img" aria-label="3D neural network"></canvas><span class="tag">Wireless and machine learning</span><h3>Channel Estimation in 5G Using Neural Network</h3>
+<span class="lbl">Objective</span><p class="mu">Explore how neural networks can improve channel estimation accuracy in 5G.</p>
+<span class="lbl">Technologies and concepts</span><p class="mu">5G communication, channel estimation, neural networks, wireless channel behaviour.</p>
+<span class="lbl">My contribution</span><p class="mu">Studied channel estimation techniques, explored neural-network approaches and built understanding of 5G principles.</p></div>
+</div></div></section>
+
+<section id="skills" class="sec alt"><div class="wrap rv">
+<h2>Technical Skills</h2>
+<div class="grid stag">
+<div class="card"><h3>Electronics and Hardware</h3><ul><li>LED circuits, hardware connections and circuit integration</li><li>Hardware testing</li><li>VLSI coursework</li></ul></div>
+<div class="card"><h3>Embedded Systems and Microcontrollers</h3><ul><li>Arduino Uno programming</li><li>Sensor interfacing, including ultrasonic distance sensing</li><li>Automatic LED intensity control</li></ul></div>
+<div class="card"><h3>Testing and Instrumentation</h3><ul><li>Assisted with calibration and maintenance of pressure, flow and temperature sensors</li><li>Exposure to DCS/PLC operations</li><li>Industrial safety standards</li></ul></div>
+<div class="card"><h3>Photovoltaic Research and Testing</h3><ul><li>Chemical preparation and solution processing</li><li>Substrate preparation and spin-coating</li><li>Device encapsulation</li><li>PV testing: Voc, Jsc/Isc, FF, PCE</li><li>Studying PIN architecture, sputtering and NiOₓ thin films</li></ul></div>
+<div class="card"><h3>Software and Productivity Tools</h3><ul><li>MS Excel and MS Word</li><li>Data management</li><li>Academic study of neural-network channel estimation for 5G</li></ul></div>
+</div>
+<p class="style-line"><b>Working style:</b> teamwork, time management, works well under pressure, adaptable.</p>
+</div></section>
+
+<section id="education" class="sec"><div class="wrap rv">
+<h2>Education</h2>
+<div class="grid stag">
+<div class="card"><h3>B.Tech, Electronics and Communication (VLSI)</h3><p class="mu">Jaypee University of Engineering and Technology, Guna, 2022–2026</p></div>
+<div class="card"><h3>Senior Secondary (12th), MP Board</h3><p class="mu">R.N. Convent High Secondary School, Guna, 2021, 63%</p></div>
+<div class="card"><h3>Secondary (10th), MP Board</h3><p class="mu">R.N. Convent High Secondary School, Guna, 2019, 85%</p></div>
+</div></div></section>
+<div class="wave" aria-hidden="true"></div>
+<section id="contact" class="sec contact alt"><div class="wrap rv">
+<h2>Contact</h2>
+<p class="lead">I am open to opportunities in core electronics and communication engineering, hardware engineering, and electronics testing and production. The fastest way to reach me is by email or LinkedIn.</p>
+<div class="btns"><a class="btn p" href="mailto:jatavdhruv89@gmail.com">Email Me</a><a class="btn" data-resume href="resume.pdf" download="Dhruv_Kumar_Jatav_Resume.pdf">Download CV</a><a class="btn" href="https://www.linkedin.com/in/Dhruv-kumar-jatav" target="_blank" rel="noopener">Open LinkedIn</a><a class="btn" data-gh href="https://github.com/dhruvjatav" target="_blank" rel="noopener">View GitHub</a></div>
+</div></section>
+</main>
+<footer>© <span id="yr">2026</span> Dhruv Kumar Jatav. Guna, Madhya Pradesh.<div style="margin-top:.5rem"><a href="https://www.linkedin.com/in/Dhruv-kumar-jatav" target="_blank" rel="noopener">LinkedIn</a><a data-gh href="https://github.com/dhruvjatav" target="_blank" rel="noopener">GitHub</a><a href="mailto:jatavdhruv89@gmail.com">Email</a><a data-resume href="resume.pdf" download="Dhruv_Kumar_Jatav_Resume.pdf">CV</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ===== UI: nav, progress, reveal, counters, tilt, waves, resume ===== */
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(i){return document.getElementById(i)};
+var nav=$('nav'),bg=$('burger'),pr=$('prog'),links=nav.querySelectorAll('.menu a');
+bg.addEventListener('click',function(){bg.setAttribute('aria-expanded',nav.classList.toggle('open'))});
+links.forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+$('yr').textContent=new Date().getFullYear();
+function sp(){pr.style.transform='scaleX('+Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')'}
+addEventListener('scroll',sp,{passive:true});sp();
+document.querySelectorAll('.stag').forEach(function(s){Array.prototype.forEach.call(s.children,function(c,i){c.style.setProperty('--i',i)})});
+function count(el){var n=+el.dataset.count;if(reduce){el.textContent=n;return}var t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);rv.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){rv.observe(el)});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('header[id],section[id]').forEach(function(s){so.observe(s)});
+if(matchMedia('(hover:hover)').matches&&!reduce)document.querySelectorAll('.tilt').forEach(function(c){
+c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',x*9+'deg');c.style.setProperty('--rx',-y*7+'deg')});
+c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
+document.querySelectorAll('.wave').forEach(function(w){var a='',b='';for(var x=0;x<=2400;x+=12){a+=(x?'L':'M')+x+' '+(30+Math.sin(x*Math.PI/100)*11).toFixed(1);b+=(x?'L':'M')+x+' '+(30+Math.sin(x*Math.PI/150+1)*7).toFixed(1)}
+w.innerHTML='<svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="'+a+'" stroke="#06B6D4"/><path d="'+b+'" stroke="#2563EB" opacity=".6"/></svg>'});
+var tt=$('toast'),tm;function toast(m){tt.textContent=m;tt.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){tt.classList.remove('on')},4500)}
+document.querySelectorAll('[data-resume]').forEach(function(rb){rb.addEventListener('click',function(e){if(location.protocol.indexOf('http')!==0)return;e.preventDefault();
+fetch(rb.getAttribute('href'),{method:'HEAD'}).then(function(r){if(!r.ok)throw 0;var a=document.createElement('a');a.href=rb.href;a.download=rb.getAttribute('download');document.body.appendChild(a);a.click();a.remove()}).catch(function(){toast('Resume not found. Add resume.pdf next to index.html to enable this button.')})})});
+document.querySelectorAll('[data-gh]').forEach(function(a){a.addEventListener('click',function(e){if(a.href.indexOf('YOUR-USERNAME')>-1){e.preventDefault();toast('Add your GitHub username in index.html to enable this link.')}})});
+})();
+/* ===== Solar-cell J–V demo (illustrative single-diode model) ===== */
+(function(){
+var li=document.getElementById('li'),df=document.getElementById('df');if(!li)return;
+function $(i){return document.getElementById(i)}
+function sim(){var I=li.value/100,d=+df.value,nV=.0388,J0=1e-11*Math.pow(10,d),Jsc=22*I,Voc=nV*Math.log(Jsc/J0+1),pts=[],best=0,bv=0,bj=0;
+function X(v){return 44+v/1.3*344}function Y(j){return 232-j/28*210}
+for(var k=0;k<=80;k++){var v=Voc*1.03*k/80,j=Math.max(0,Jsc-J0*(Math.exp(v/nV)-1)),p=v*j;if(p>best){best=p;bv=v;bj=j}pts.push([X(v),Y(j)])}
+var D='M'+pts.map(function(q){return q[0].toFixed(1)+' '+q[1].toFixed(1)}).join('L');
+$('cv').setAttribute('d',D);$('ar').setAttribute('d',D+'L'+pts[80][0].toFixed(1)+' 232L44 232Z');
+var m=$('mb');m.setAttribute('x',44);m.setAttribute('y',Y(bj));m.setAttribute('width',X(bv)-44);m.setAttribute('height',232-Y(bj));
+$('mp').setAttribute('cx',X(bv));$('mp').setAttribute('cy',Y(bj));
+$('lv').textContent=li.value+'% sun';$('dv').textContent='×'+Math.round(Math.pow(10,d));
+$('oV').textContent=Voc.toFixed(2)+' V';$('oJ').textContent=Jsc.toFixed(1);$('oF').textContent=(best/(Voc*Jsc)*100).toFixed(0)+'%';$('oP').textContent=(best/(100*I)*100).toFixed(1)+'%'}
+li.addEventListener('input',sim);df.addEventListener('input',sim);sim();
+})();
+
+/* ===== Three.js: hero chip, project illustrations, PCB background ===== */
+(function(){
+'use strict';
+if(!window.THREE)return;
+var M=THREE,sc=[],bgo,mx=0,my=0,t=0,hq=innerWidth>860,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,prog=0;
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function mat(c,o){return new M.MeshStandardMaterial(Object.assign({color:c,roughness:.35,metalness:.2,flatShading:true},o||{}))}
+function bx(w,h,d,c,x,y,z){var m=new M.Mesh(new M.BoxGeometry(w,h,d),mat(c));m.position.set(x||0,y||0,z||0);m.add(new M.LineSegments(new M.EdgesGeometry(m.geometry),new M.LineBasicMaterial({color:0x93c5fd,transparent:true,opacity:.5})));return m}
+function glow(m,c){m.material.emissive=c.clone().multiplyScalar(.55);return m}
+var B={about:function(a,b,g){g.add(bx(2.4,.5,2.4,a),glow(bx(1.2,.25,1.2,b,0,.37,0),b));
+for(var i=0;i<5;i++)for(var s=0;s<4;s++){var p=bx(.12,.12,.5,0xe5e7eb),o=-.9+i*.45;
+if(s<2)p.position.set(o,0,s?-1.45:1.45);else{p.rotation.y=1.5708;p.position.set(s==2?1.45:-1.45,0,o)}g.add(p)}}};
+B.hero=function(a,b,g){
+g.add(bx(6.6,.16,4.6,0x0c1a33,0,-.1,0));
+var chip=new M.Group();B.about(a,b,chip);chip.scale.setScalar(.8);chip.position.y=.3;g.add(chip);
+var tm=new M.MeshBasicMaterial({color:a,transparent:true,opacity:.8}),pm=new M.MeshBasicMaterial({color:b});
+function tr(x,z,w,d){var m=new M.Mesh(new M.BoxGeometry(w,.02,d),tm);m.position.set(x,0,z);g.add(m)}
+function pad(x,z){var m=new M.Mesh(new M.SphereGeometry(.07,10,10),pm);m.position.set(x,.02,z);g.add(m)}
+var pu=[];
+for(var i=0;i<5;i++){var o=-.72+i*.36;tr(-2.11,o,1.9,.04);tr(2.11,o,1.9,.04);tr(o,-1.61,.04,.9);tr(o,1.61,.04,.9);pad(-3.06,o);pad(3.06,o);pad(o,-2.06);pad(o,2.06)}
+for(var k=0;k<6;k++){var m=new M.Mesh(new M.SphereGeometry(.06,10,10),new M.MeshBasicMaterial({color:0xbae6fd}));m.userData={s:k%2?1:-1,z:-.72+(k%5)*.36};g.add(m);pu.push(m)}
+g.add(bx(.35,.22,.22,0x1e3a5f,-2.5,.1,1.7),bx(.35,.22,.22,0x1e3a5f,2.5,.1,-1.7),bx(.22,.14,.5,0x1e3a5f,2.4,.07,1.6));
+return function(t){pu.forEach(function(m,i){var q=(t*.5+i*.17)%1;m.position.set(m.userData.s*(1.16+q*1.9),.03,m.userData.z)})}};
+
+B.street=function(a,b,g){g.add(bx(3.2,.14,2,0x1e3a8a,0,-1,0),bx(1.1,.12,.8,0x0e7490,.9,-.88,.5));
+var pole=new M.Mesh(new M.CylinderGeometry(.06,.08,2.2,12),mat(0xcbd5e1));pole.position.set(-.9,.1,0);g.add(pole,bx(1.3,.07,.07,0xcbd5e1,-.25,1.2,0));
+var lamp=glow(new M.Mesh(new M.SphereGeometry(.2,18,18),mat(b)),b);lamp.position.set(.4,1.1,0);g.add(lamp);
+var cone=new M.Mesh(new M.ConeGeometry(1,2.1,28,1,true),new M.MeshBasicMaterial({color:b,transparent:true,opacity:.18,side:M.DoubleSide}));cone.position.set(.4,.05,0);g.add(cone);
+for(var i=0;i<3;i++)g.add(glow(bx(.16,.1,.16,a,.55+i*.35,-.78,.5),a));
+return function(t){var k=.5+.5*Math.sin(t*2);lamp.material.emissiveIntensity=.4+k;cone.material.opacity=.1+.14*k}};
+B.ultra=function(a,b,g){g.add(bx(2.8,.8,.18,a,0,0,0));
+[-.8,.8].forEach(function(x){var c=new M.Mesh(new M.CylinderGeometry(.45,.45,.35,24),mat(0xe2e8f0,{metalness:.6}));c.rotation.x=1.5708;c.position.set(x,0,.2);g.add(c)});
+for(var i=0;i<4;i++)g.add(bx(.08,.35,.08,0xe2e8f0,-.6+i*.4,-.55,0));
+g.add(bx(1.2,1.4,.15,0x93c5fd,0,0,3.3));
+var rg=[0,1,2,3].map(function(){var m=new M.Mesh(new M.TorusGeometry(1,.03,8,48),new M.MeshBasicMaterial({color:b,transparent:true}));g.add(m);return m});
+return function(t){rg.forEach(function(m,i){var u=(t*.6+i*.25)%1,z=.5+u*2.6;m.position.z=z;m.scale.setScalar(.5+u*.9);m.material.opacity=.85*(1-u)})}};
+B.nn=function(a,b,g){var L=[3,4,2],nodes=[],X=[-1.8,0,1.8],P=[];
+L.forEach(function(n,l){for(var i=0;i<n;i++){var m=glow(new M.Mesh(new M.SphereGeometry(.2,16,16),mat(l==1?a:b)),l==1?a:b);m.position.set(X[l],(i-(n-1)/2)*.95,0);m.userData.l=l;g.add(m);nodes.push(m)}});
+nodes.forEach(function(p){nodes.forEach(function(q){if(q.userData.l==p.userData.l+1)P.push(p.position.x,p.position.y,0,q.position.x,q.position.y,0)})});
+var lg=new M.BufferGeometry();lg.setAttribute('position',new M.BufferAttribute(new Float32Array(P),3));
+g.add(new M.LineSegments(lg,new M.LineBasicMaterial({color:a,transparent:true,opacity:.5})));
+return function(t){nodes.forEach(function(m){var k=Math.max(0,Math.sin(t*3-m.userData.l*1.3));m.scale.setScalar(1+.45*k);m.material.emissiveIntensity=.4+k})}};
+function dots(n,sp,col,sz){var p=new Float32Array(n*3);for(var i=0;i<n*3;i++)p[i]=(Math.random()-.5)*sp;var G=new M.BufferGeometry();G.setAttribute('position',new M.BufferAttribute(p,3));return new M.Points(G,new M.PointsMaterial({color:col,size:sz,transparent:true,opacity:.75}))}
+function pcbBg(cv){var r;try{r=new M.WebGLRenderer({canvas:cv,alpha:true,antialias:false})}catch(e){cv.remove();return null}
+r.setPixelRatio(1);var s=new M.Scene(),c=new M.PerspectiveCamera(50,1,.1,80),N=hq?30:14,pos=[],tr=[],ends=[],pu=[];
+for(var i=0;i<N;i++){var x=(Math.random()-.5)*30,z=(Math.random()-.5)*16,dx=(Math.random()<.5?-1:1)*(2+Math.random()*5),dz=(Math.random()<.5?-1:1)*(2+Math.random()*4);
+tr.push([x,z,x+dx,z+dz]);pos.push(x,0,z,x+dx,0,z,x+dx,0,z,x+dx,0,z+dz);ends.push(x,0,z,x+dx,0,z+dz)}
+var lg=new M.BufferGeometry();lg.setAttribute('position',new M.BufferAttribute(new Float32Array(pos),3));
+s.add(new M.LineSegments(lg,new M.LineBasicMaterial({color:0x60a5fa,transparent:true,opacity:.5})));
+var eg=new M.BufferGeometry();eg.setAttribute('position',new M.BufferAttribute(new Float32Array(ends),3));
+s.add(new M.Points(eg,new M.PointsMaterial({color:0x2563EB,size:.22})));
+for(i=0;i<N;i++){var m=new M.Mesh(new M.SphereGeometry(.1,8,8),new M.MeshBasicMaterial({color:0x06B6D4}));m.userData={i:i,p:Math.random()};s.add(m);pu.push(m)}
+var pt=dots(hq?120:50,24,0x3B82F6,.07);pt.position.y=3;s.add(pt);
+return{r:r,s:s,c:c,up:function(t){pu.forEach(function(m){var T=tr[m.userData.i],u=(t*.3+m.userData.p)%1;
+if(u<.5)m.position.set(T[0]+(T[2]-T[0])*u*2,0,T[1]);else m.position.set(T[2],0,T[1]+(T[3]-T[1])*(u-.5)*2)});
+pt.rotation.y=t*.05;pt.position.y=3+Math.sin(t*.5);c.position.set(mx*2,9-prog*2,10-prog*3);c.lookAt(0,0,0)}}}
+document.querySelectorAll('canvas.s3d').forEach(function(cv){
+var r,n=cv.dataset.s,hero=n==='hero';
+try{r=new M.WebGLRenderer({canvas:cv,alpha:true,antialias:hq})}catch(e){cv.remove();return}
+r.setPixelRatio(Math.min(devicePixelRatio,hq?2:1.5));
+var a=hero?new M.Color(0x3B82F6):new M.Color(0x2563EB),b=new M.Color(0x06B6D4),s=new M.Scene(),c=new M.PerspectiveCamera(hero?34:38,1,.1,50);
+hero?c.position.set(0,4.4,7):c.position.set(0,1.4,7.2);c.lookAt(0,0,0);
+s.add(new M.AmbientLight(0xffffff,.9));var d=new M.DirectionalLight(0xffffff,1.1);d.position.set(3,5,4);s.add(d);
+var p=new M.PointLight(b,1.4,20);p.position.set(-3,2,3);s.add(p);
+var g=new M.Group();s.add(g);var pts=null;if(hero){pts=dots(70,8,0x06B6D4,.07);s.add(pts)}
+sc.push({r:r,s:s,c:c,g:g,up:B[n](a,b,g),cv:cv,v:false,hero:hero,pts:pts,ph:Math.random()*6})});
+var bc=document.getElementById('bg');bgo=bc?pcbBg(bc):null;
+function rs(){sc.forEach(function(o){var w=o.cv.clientWidth,h=o.cv.clientHeight;o.r.setSize(w,h,false);o.c.aspect=w/h;o.c.updateProjectionMatrix()});
+if(bgo){bgo.r.setSize(innerWidth,innerHeight,false);bgo.c.aspect=innerWidth/innerHeight;bgo.c.updateProjectionMatrix()}}
+rs();addEventListener('resize',rs);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){sc.forEach(function(o){if(o.cv===e.target)o.v=e.isIntersecting})})});
+sc.forEach(function(o){io.observe(o.cv)});
+var fr=0;
+(function loop(){if(!reduce)t+=.01;fr++;prog=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight);
+sc.forEach(function(o){if(!o.v&&t>.1)return;
+o.g.rotation.y=(o.hero?Math.sin(t*.45)*.55:Math.sin(t*.5+o.ph)*.6)+mx*.5;o.g.rotation.x=(o.hero?.1:.15)+my*.25;
+if(o.pts){o.pts.rotation.y=t*.15+mx*.4;o.pts.rotation.x=my*.3}
+if(o.up)o.up(t);o.r.render(o.s,o.c)});
+if(bgo&&(hq||fr%2==0)){bgo.up(t);bgo.r.render(bgo.s,bgo.c)}
+requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
